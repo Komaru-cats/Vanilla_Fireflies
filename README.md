@@ -10,16 +10,33 @@
 - William Wythers' Expanded Ecosphere
 - Nature's Spirit
 
-## 📚Fireflies Settings:
-- If you want to use pre-made modes use `/function vanilla_fireflies:menu`
-- You can also change the amount of fireflies with `/function vanilla_fireflies:amount {amount:<an actual integer amount of fireflies particles>}`
-- Or you can fine-tune the parameters using `/function vanilla_fireflies:configure {amount:<an actual integer amount of fireflies particles>, speed:<an actual float speed of particles>, delta_x:<how far along the X axis from the player can the particles appear>, delta_z:<how far along the Z axis from the player can the particles appear>, delta_y:<how far along the Y axis from the player can the particles appear>}`
-  - Note: Default values are:
-    - amount: 60
-    - speed: 0.3
-    - delta_x: 40
-    - delta_y: 10
-    - delta_z: 40
+---
+
+## 📚 Fireflies Settings
+
+The easiest and recommended way to customize your experience is through the interactive chat menu!
+
+* **Open the Main Menu:** `/function vanilla_fireflies:menu`
+*(Use this to quickly select pre-made modes or open the new visual Detailed Configuration dialog).*
+
+---
+
+### 🛠️ Advanced (Manual Commands)
+
+For users who prefer typing commands manually or want to use them inside command blocks, you can bypass the menu using the following functions:
+
+* **Quick Amount Change:**
+`/function vanilla_fireflies:amount {amount:<integer>}`
+* **Fine-Tune Everything:**
+`/function vanilla_fireflies:configure {amount:<integer>, speed:<float>, delta_x:<float>, delta_y:<float>, delta_z:<float>}`
+
+> **💡 Default Parameters Reference:**
+> If you ever need to reset or refer to the base settings, the defaults are:
+> * `amount`: 60
+> * `speed`: 0.3
+> * `delta_x`: 40
+> * `delta_y`: 10
+> * `delta_z`: 40
 
 ## 📂Installing as datapack
 - Download and install datapack in the world

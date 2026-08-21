@@ -1,0 +1,83 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "Fireflies Configuration"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "Configure the parameters for fireflies particles.\n\nSpecify the amount, speed, and spread distance (X, Y, Z) from the player."
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "label": {
+        "translate": "Amount (integer)"
+      },
+      "label_visible": true,
+      "width": 80,
+      "initial": "50",
+      "max_length": 10,
+      "key": "amount"
+    },
+    {
+      "type": "minecraft:text",
+      "label": {
+        "translate": "Speed (float)"
+      },
+      "label_visible": true,
+      "width": 80,
+      "initial": "0.1",
+      "max_length": 10,
+      "key": "speed"
+    },
+    {
+      "type": "minecraft:text",
+      "label": {
+        "translate": "Delta X"
+      },
+      "label_visible": true,
+      "width": 80,
+      "initial": "10",
+      "max_length": 10,
+      "key": "delta_x"
+    },
+    {
+      "type": "minecraft:text",
+      "label": {
+        "translate": "Delta Y"
+      },
+      "label_visible": true,
+      "width": 80,
+      "initial": "10",
+      "max_length": 10,
+      "key": "delta_y"
+    },
+    {
+      "type": "minecraft:text",
+      "label": {
+        "translate": "Delta Z"
+      },
+      "label_visible": true,
+      "width": 80,
+      "initial": "10",
+      "max_length": 10,
+      "key": "delta_z"
+    }
+  ],
+  "action": {
+    "label": {
+      "translate": "Apply Settings"
+    },
+    "action": {
+      "type": "dynamic/run_command",
+      "template": "/function vanilla_fireflies:configure {amount:$(amount), speed:$(speed), delta_x:$(delta_x), delta_z:$(delta_z), delta_y:$(delta_y)}"
+    }
+  },
+  "pause": false,
+  "can_close_with_escape": true,
+  "after_action": "close"
+}
