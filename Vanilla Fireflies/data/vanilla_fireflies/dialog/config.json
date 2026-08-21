@@ -19,7 +19,7 @@
       },
       "label_visible": true,
       "width": 80,
-      "initial": "50",
+      "initial": "25",
       "max_length": 10,
       "key": "amount"
     },
@@ -30,7 +30,7 @@
       },
       "label_visible": true,
       "width": 80,
-      "initial": "0.1",
+      "initial": "0.3",
       "max_length": 10,
       "key": "speed"
     },
@@ -41,7 +41,7 @@
       },
       "label_visible": true,
       "width": 80,
-      "initial": "10",
+      "initial": "140",
       "max_length": 10,
       "key": "delta_x"
     },
@@ -63,7 +63,7 @@
       },
       "label_visible": true,
       "width": 80,
-      "initial": "10",
+      "initial": "40",
       "max_length": 10,
       "key": "delta_z"
     }
